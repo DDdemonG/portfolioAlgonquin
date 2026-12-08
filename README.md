@@ -1,6 +1,6 @@
 # CST8279 Selected Coursework & Activities (5 Items)
 
-1. **[Lab 3 – Days in Year Calculator](./lab3/getDaysInYear.py)** – Calculates the total number of days in a user-specified year (handling leap years) using Python's `datetime` module (modified based on the tutor's feedback).
+1. **[Lab 3 – Days in Year Calculator](./lab3/getDaysInYear.py)** – Calculates the total number of days in a user-specified year (handling leap years) using Python's `datetime` module (modified based on the professor's feedback).
 2. **[Lab 5 – Minimum Value Finder](./lab5/min.py)** – Implements a custom linear-search function to find the minimum value in a list without relying on built-in `min()`.
 3. **[Lab 7 – Tuple Manipulation](./lab7/manipulateTuple.py)** – Demonstrates type conversion between immutable tuples and mutable lists to modify tuple elements.
 4. **[Midterm – Shape Drawing Tool](./midTerm/draw.py)** – An interactive menu-driven drawing tool supporting both `turtle` graphics (triangle, circle, square) and ASCII terminal rendering.
